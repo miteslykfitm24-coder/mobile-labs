@@ -1,0 +1,6 @@
+.actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.btn { border: none; border-radius: 6px; padding: 6px 10px; color: #fff; font-size: 14px; cursor: pointer; }
+.btn.green { background: #2e9d46; }
+.btn.orange { background: #f08c00; }
+.btn.red { background: #d9363e; }
+.btn:hover { filter: brightness(1.1); }

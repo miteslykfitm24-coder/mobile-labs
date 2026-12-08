@@ -1,0 +1,15 @@
+.box { background: #fff; border-radius: 12px; padding: 24px; max-width: 640px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.box h2 { margin-top: 0; }
+.btn { border: none; border-radius: 8px; padding: 10px 18px; font-size: 16px; background: #1976d2; color: #fff; cursor: pointer; }
+.btn:disabled { background: #b0b7c3; cursor: not-allowed; }
+.btn.red { background: #d9363e; }
+.row { display: flex; gap: 10px; margin: 12px 0; }
+.input { flex: 1; padding: 10px; font-size: 16px; border: 1px solid #c5cad3; border-radius: 8px; }
+.text-block { margin-top: 16px; padding: 16px; background: #e8f4fd; border-radius: 8px; font-size: 18px; }
+.dice-value { font-size: 64px; margin: 8px 0; }
+.history { display: flex; flex-wrap: wrap; gap: 8px; }
+.history span { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; background: #fff3cd; border-radius: 8px; font-weight: 700; }
+.notes { list-style: none; padding: 0; }
+.notes li { background: #fffbe6; border-left: 4px solid #f0b400; padding: 8px 12px; margin-bottom: 8px; border-radius: 4px; }
+.color-area { flex: 1; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: 700; text-shadow: 0 1px 3px rgba(0,0,0,.4); transition: background-color .6s; min-height: 420px; }
+.color-area input { width: 90px; font-size: 18px; padding: 6px; border-radius: 6px; border: none; text-align: center; }

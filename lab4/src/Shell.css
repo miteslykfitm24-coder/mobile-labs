@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; color: #222; background: #f6f7fb; }
+.shell { min-height: 100vh; display: flex; flex-direction: column; }
+.shell-header { background: #20232a; color: #fff; padding: 10px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.shell-title { font-weight: 700; color: #61dafb; }
+.shell-header nav { display: flex; gap: 6px; flex-wrap: wrap; flex: 1; }
+.shell-header nav a { color: #ddd; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 14px; }
+.shell-header nav a.active { background: #61dafb; color: #20232a; font-weight: 600; }
+.shell-author { font-size: 13px; color: #aaa; }
+.shell-main { flex: 1; display: flex; flex-direction: column; padding: 24px; }

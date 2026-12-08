@@ -1,0 +1,6 @@
+.user-card .icon { margin-right: 6px; }
+.user-card.banned { opacity: 0.75; background: #f1f1f1; }
+.banned-label { display: inline-block; background: #555; color: #fff; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-bottom: 4px; }
+.premium { margin-top: 8px; color: #b8860b; font-weight: 700; }
+.reason { color: #a33; font-style: italic; }
+.activate-btn { margin-top: 8px; padding: 6px 14px; border: none; border-radius: 6px; background: #2e9d46; color: #fff; cursor: pointer; }
